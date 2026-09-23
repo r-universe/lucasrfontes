@@ -5,4 +5,4 @@
 [submodule "dtsus"]
 	path = dtsus
 	url = https://github.com/LucasRFontes/dtsus
-	branch = *release
+	branch = v0.3.0
