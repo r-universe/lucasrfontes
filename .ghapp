@@ -1,0 +1,10 @@
+{
+  "id": 191858138,
+  "created_at": "2026-12-12T00:11:11.000Z",
+  "repository_selection": "selected",
+  "permissions": {
+    "metadata": "read",
+    "statuses": "write"
+  },
+  "repositories": ["dtsus", "lucasrfontes.r-universe.dev"]
+}
