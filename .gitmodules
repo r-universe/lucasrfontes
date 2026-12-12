@@ -1,5 +1,8 @@
 [submodule ".registry"]
 	path = .registry
-	url = https://github.com/r-universe-org/cran-to-git
-	shallow = true
+	url = https://github.com/lucasrfontes/lucasrfontes.r-universe.dev
 	branch = HEAD
+[submodule "dtsus"]
+	path = dtsus
+	url = https://github.com/LucasRFontes/dtsus
+	branch = *release
