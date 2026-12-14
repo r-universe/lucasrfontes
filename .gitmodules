@@ -6,3 +6,6 @@
 	path = dtsus
 	url = https://github.com/LucasRFontes/dtsus
 	branch = v0.3.0
+[submodule "read.dbc"]
+	path = read.dbc
+	url = https://github.com/danicat/read.dbc
